@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+import { pageMeta } from "@/lib/og";
+
+export const metadata: Metadata = pageMeta(
+  "/about",
+  "About OpenMedina",
+  "What OpenMedina is: a free public information site for Medina County, Ohio, built by Telep IO LLC. Every figure links to its official source.",
+);
 
 export default function AboutPage() {
   return (
