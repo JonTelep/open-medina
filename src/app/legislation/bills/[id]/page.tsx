@@ -16,7 +16,10 @@ async function load(params: Promise<{ id: string }>) {
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const d = await load(params);
-  return d ? { title: `${d.bill.billNumber}: ${d.bill.title}` } : {};
+  if (!d) return {};
+  const path = `/legislation/bills/${d.bill.id}`;
+  const description = `Ohio ${d.bill.billNumber}: ${d.bill.title}. Status, sponsors and roll call votes by Medina County's state legislators, linked to LegiScan and legislature.ohio.gov.`;
+  return { title: `${d.bill.billNumber}: ${d.bill.title}`, description, alternates: { canonical: path } };
 }
 
 export default async function BillPage({ params }: { params: Promise<{ id: string }> }) {

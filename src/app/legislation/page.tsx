@@ -60,7 +60,7 @@ export default async function LegislationPage({ searchParams }: { searchParams: 
 
       {legs.length > 0 && (
         <section>
-          <h2 className="mb-3 text-xl font-semibold">Medina County&apos;s state legislators</h2>
+          <h2 className="mb-3 text-xl font-semibold">Who represents Medina County in the Ohio legislature</h2>
           <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {legs.map((l) => (
               <li key={l.id} className="rounded-lg border border-[var(--royal)] bg-white p-4">

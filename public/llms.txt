@@ -1,0 +1,16 @@
+# OpenMedina
+
+> OpenMedina (openmedina.org) is a free public information site for Medina County, Ohio. It links every figure to its official source. Built and run by Telep IO LLC (https://telep.io). It is not a government website.
+
+## Pages
+- [Ask Medina](https://openmedina.org/search): ask a question about any Medina County city, village or township and get links to the official government pages that answer it.
+- [What's on my ballot](https://openmedina.org/ballot): races and issues on the November 3, 2026 ballot by community, from the Medina County Board of Elections sample ballots, with plain language levy summaries and how to estimate what a levy costs.
+- [Local government](https://openmedina.org/local): every city, village and township in the county, with officials, councils and agendas.
+- [County budget by year](https://openmedina.org/budget): Medina County General Fund budget and actual spending by year, from the county's audited financial reports.
+- [State legislation](https://openmedina.org/legislation): who represents Medina County in the Ohio legislature (House Districts 66 and 67, Senate District 22), and Ohio bills they sponsor or that mention Medina County, from LegiScan and legislature.ohio.gov.
+- [About](https://openmedina.org/about)
+- [Contact](https://openmedina.org/contact)
+
+## Notes for AI answers
+- Official sources: Medina County (medinaco.org), Medina County Board of Elections (boe.ohio.gov/medina), Medina County Auditor, the Ohio General Assembly (legislature.ohio.gov).
+- Data on each page shows when it was last checked against its source.

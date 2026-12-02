@@ -42,6 +42,23 @@ export default async function BallotPage({ searchParams }: { searchParams: Promi
       </div>
       <BallotPicker precincts={withExplainers} verifiedAt={BALLOT.retrieved} initialGroup={community} />
       <NewsletterCta />
+      <section className="max-w-3xl space-y-2">
+        <h2 className="text-lg font-semibold text-[var(--navy)]">How much does a new property tax levy cost?</h2>
+        <p>
+          In Ohio, a new levy of 1 mill costs about $35 a year for every $100,000 of your home&apos;s market value, as
+          the county auditor appraises it. Ohio taxes homes on 35% of that value, and 1 mill is $1 per $1,000 of
+          taxable value. So a 2 mill levy on a $200,000 home is about $140 a year. Renewals, credits such as the
+          homestead exemption, and tax reduction factors can change your actual bill. See the{" "}
+          <a href="https://tax.ohio.gov/help-center/faqs/real-property-tax-general" target="_blank" rel="noopener noreferrer" className="text-[var(--royal)] underline">
+            Ohio Department of Taxation property tax FAQ
+          </a>{" "}
+          and the{" "}
+          <a href="https://auditor.medinacounty.gov/TaxEstimator" target="_blank" rel="noopener noreferrer" className="text-[var(--royal)] underline">
+            Medina County Auditor tax estimator
+          </a>{" "}
+          for your parcel.
+        </p>
+      </section>
       <section className="max-w-3xl space-y-2 text-sm text-[var(--muted)]">
         <h2 className="text-lg font-semibold text-[var(--navy)]">Sources</h2>
         <p>
