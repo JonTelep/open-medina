@@ -12,6 +12,7 @@ const EXPECTED: { href: string; label: string }[] = [
   { href: "https://memes.telep.io/", label: "telep.io memes" },
   { href: "https://white.telep.io/", label: "white.telep.io, filming light and camera test" },
   { href: "https://seo.telep.io/", label: "AskMentions, see if AI answers mention you" },
+  { href: "https://rfps.telep.io/", label: "Free RFPs, government bids with plain-English summaries" },
 ];
 
 describe("Our other sites", () => {
